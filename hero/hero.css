@@ -1,0 +1,182 @@
+/* ============================================
+   HERO SECTION
+============================================ */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 800px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.layer {
+  will-change: transform;
+}
+
+/* ============================================
+   GLOBAL BACKGROUND (circle.webp)
+============================================ */
+.hero-bg {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glow-circle {
+  width: 130vw;
+  max-width: 1300px;
+  height: auto;
+  opacity: 1;
+  filter: none;
+  will-change: transform;
+  transform-origin: center center;
+}
+
+/* ============================================
+   HERO CONTENT
+============================================ */
+.hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: heroFadeUp 1.2s cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(72px, 9vw, 130px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  line-height: 0.92;
+  margin-bottom: 28px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.hero-sub {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 52px;
+  max-width: 440px;
+  line-height: 1.7;
+  text-align: center;
+  animation: heroFadeUp 1.2s 0.2s cubic-bezier(0.25, 1, 0.5, 1) both;
+}
+
+/* ============================================
+   HERO CTA BUTTON
+============================================ */
+.hero-cta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #ffffff;
+  color: #0b0c10;
+  border: none;
+  padding: 7px 7px 7px 32px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.25rem;
+  border-radius: 9999px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  padding-top: 10px;
+  cursor: none;
+  transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  animation: heroFadeUp 1.2s 0.35s cubic-bezier(0.25, 1, 0.5, 1) both;
+  outline: none;
+}
+
+.hero-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px -8px rgba(255, 255, 255, 0.25);
+  background: #f4f4f4;
+}
+
+/* ============================================
+   ARROW ANIMATION — Circle Dark
+============================================ */
+.circle-icon-dark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: #0b0c10;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  margin-top: -3px;
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* Both arrow spans inside circular icon */
+.circle-icon-dark .arrow-main,
+.circle-icon-dark .arrow-hover {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.45s cubic-bezier(0.25, 1, 0.5, 1);
+  line-height: 1;
+}
+
+.circle-icon-dark .arrow-main {
+  transform: translateX(0);
+}
+
+.circle-icon-dark .arrow-hover {
+  transform: translateX(-42px); /* starts off-screen left */
+}
+
+/* On CTA hover: exit right / enter from left */
+.hero-cta:hover .circle-icon-dark .arrow-main {
+  transform: translateX(42px); /* exits right */
+}
+
+.hero-cta:hover .circle-icon-dark .arrow-hover {
+  transform: translateX(0); /* enters from left */
+}
+
+.hero-cta:hover .circle-icon-dark {
+  transform: scale(1.08);
+}
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: clamp(52px, 14vw, 80px);
+  }
+}

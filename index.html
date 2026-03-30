@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metalabs Premium Experience</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Modules CSS -->
+    <link rel="stylesheet" href="./header/header.css" />
+    <link rel="stylesheet" href="./hero/hero.css" />
+</head>
+<body class="dark-theme">
+
+    <div class="custom-cursor"></div>
+
+    <!-- Global Background Level -->
+    <div class="hero-bg" id="track-circle">
+        <img class="glow-circle" src="./circle.webp" alt="Background Glow" />
+    </div>
+
+    <!-- Header Module -->
+    <header class="header">
+        <div class="header-inner">
+            <nav class="nav-links">
+                <a href="#" class="active">HOME</a>
+                <a href="#">PROCESS</a>
+                <a href="#">CASES</a>
+                <a href="#">ABOUT</a>
+            </nav>
+            <div class="logo">
+                <img src="./Vector.svg" alt="Metalabs Logo" />
+            </div>
+            <div class="header-right">
+                <button class="nav-cta">CONTACT US 
+                    <span class="circle-icon">
+                        <span class="arrow-main">→</span>
+                        <span class="arrow-hover">→</span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Module -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title layer" data-depth="0.3">EMPOWERING YOUR CRYPTO<br/>JOURNEY.</h1>
+                <p class="hero-sub layer" data-depth="0.3">Join our revolution for a brighter future through innovative, personalized empowerment.</p>
+                <button class="hero-cta layer" data-depth="0.4">REQUEST DEMO 
+                    <span class="circle-icon-dark">
+                        <span class="arrow-main">→</span>
+                        <span class="arrow-hover">→</span>
+                    </span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 2 — Visual Feature Section -->
+        <section class="section-2">
+            <div class="section-content">
+                <div class="s2-text">
+                    <p class="s2-label">OUR APPROACH</p>
+                    <h2 class="s2-title">ARCHITECTING<br/>THE FUTURE.</h2>
+                    <p class="s2-body">We bridge the gap between ambitious vision and seamless execution. Our platform gives you the tools, intelligence, and infrastructure to operate at the highest level — without compromise.</p>
+                    <div class="s2-stats">
+                        <div class="stat">
+                            <span class="stat-num">$2.4B</span>
+                            <span class="stat-label">Assets Managed</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num">140+</span>
+                            <span class="stat-label">Markets Covered</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num">99.9%</span>
+                            <span class="stat-label">Uptime SLA</span>
+                        </div>
+                    </div>
+                    <button class="s2-cta">
+                        LEARN MORE
+                        <span class="circle-icon-dark">
+                            <span class="arrow-main">→</span>
+                            <span class="arrow-hover">→</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Spacer for scrollability -->
+        <section class="spacer"></section>
+    </main>
+
+    <!-- Modules JS -->
+    <script type="module" src="./utils/gsap-init.js"></script>
+    <script type="module" src="./header/header.js"></script>
+    <script type="module" src="./hero/hero.js"></script>
+</body>
+</html>
